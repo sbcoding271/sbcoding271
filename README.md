@@ -1,193 +1,126 @@
-&#x20;\<!-- README.md -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090D1F,30:253B80,65:6938C4,100:00B8D9&text=SANSKAR%20BORATE&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=43&desc=COMPUTER%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPER&descSize=15&descAlignY=64](https://capsule-render.vercel.app/api?type=venom\&height=240\&color=0:090D1F,30:253B80,65:6938C4,100:00B8D9\&text=SANSKAR%20BORATE\&fontSize=52\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=43\&desc=COMPUTER%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPER\&descSize=15\&descAlignY=64)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:ff3c5f&height=220&section=header&text=SANSKAR%20TANAJI%20BORATE&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=COMPUTER%20ENGINEERING%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=15" width="100%"/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FF4B6E&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Passionate+about+Software+Development;Exploring+AI+%26+Machine+Learning;Building+Innovative+Technology" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Computer+Engineering+Student+%F0%9F%8E%93;Software+Development+Enthusiast+%F0%9F%92%BB;Exploring+AI+%2F+ML+%26+IoT+%F0%9F%A4%96;Turning+Ideas+Into+Reality+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=18\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=800\&lines=Welcome+to+my+GitHub+Profile!;Computer+Engineering+Student+%F0%9F%8E%93;Software+Development+Enthusiast+%F0%9F%92%BB;Exploring+AI+%2F+ML+%26+IoT+%F0%9F%A4%96;Turning+Ideas+Into+Reality+%E2%9C%A8)" alt="Animated typing introduction"/>
+<br/>
 
-\<br/>
+<a href="https://www.linkedin.com/in/sanskarboratesb">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:sanskarboratesb@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/sbcoding271">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://github.com/sbcoding271](https://github.com/sbcoding271)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/sanskarboratesb](https://www.linkedin.com/in/sanskarboratesb)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:sanskarboratesb\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=sbcoding271&label=PROFILE+VIEWS&color=6938C4&style=for-the-badge](https://komarev.com/ghpvc/?username=sbcoding271\&label=PROFILE+VIEWS\&color=6938C4\&style=for-the-badge)" />
-
-**Learn • Build • Innovate • Grow**
-
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Sanskar Tanaji Borate**, a Computer Engineering student at **International Institute of Information Technology (I²IT), Pune, India**.
+Hello! I'm **Sanskar Tanaji Borate**, a Computer Engineering student at **International Institute of Information Technology (I²IT), Pune**.
 
-I am passionate about software development, programming, Artificial Intelligence and emerging technologies.
+I am passionate about programming, software development, Artificial Intelligence and emerging technologies. I enjoy learning new technologies and building practical solutions to real-world problems.
 
-- 🎓 Pursuing B.Tech in Computer Engineering.
+- 🎓 Pursuing B.Tech in Computer Engineering at I²IT Pune.
 - 💻 Interested in Software Engineering and Application Development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🐍 Working with Python and data science libraries.
-- 🌐 Interested in Web Development and Database Management.
-- 🔌 Exploring IoT and automation technologies.
-- 🚀 Always learning and building new skills.
-
-> "Great things are built through curiosity, consistency and creativity."
+- 🌐 Interested in Web Development and modern technologies.
+- 🚀 Always learning, building and improving.
 
 ---
 
 ## 🎓 Education
 
-| Qualification                                | Institution                                                    |
-| -------------------------------------------- | -------------------------------------------------------------- |
-| B.Tech – Computer Engineering                | International Institute of Information Technology (I²IT), Pune |
-| Diploma – Information Technology (2023–2026) | SVPM's Institute of Technology & Engineering, Malegaon (Bk)    |
-| SSC                                          | St. Sebastian High School & Jr. College, Daund                 |
+| Qualification | Institution |
+|---|---|
+| B.Tech – Computer Engineering | International Institute of Information Technology (I²IT), Pune |
+| Diploma – Information Technology | SVPM's Institute of Technology & Engineering |
 
 ---
 
-## 💼 Internship Experience
-
-**Air Guruji International**
-
-*AI / ML / IoT / Python Intern*
-
-- Practical exposure to Python programming and automation.
-- Learning AI and Machine Learning concepts.
-- Exploring IoT integration and real-time data processing.
-- Working with NumPy, Pandas and Scikit-learn.
-- Developing technical and problem-solving skills.
-
----
-
-## 💻 Professional Experience
-
-**Cam Computer Training Centre, Daund**
-
-*Computer Trainer | 1 Year Experience*
-
-- Taught foundational and advanced computer skills.
-- Guided students in MS Office and internet fundamentals.
-- Introduced basic programming concepts.
-- Helped students develop practical computer skills.
-
----
-
-## 🏆 Technical Activities
-
-**Technovision**
-
-- Participated in technical competitions.
-- Participated in poster presentations.
-- Engaged in technical learning and innovation activities.
-
----
-
-## ⚡ Tech Stack & Skills
-
-\<div align="center">
+## 🛠️ Technologies & Tools
 
 ### Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,dart&theme=dark](https://skillicons.dev/icons?i=python,java,c,cpp,js,dart\&theme=dark)" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js"/>
+</p>
 
 ### Web Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind"/>
+</p>
 
-### AI / ML & Data Science
+### Database & Backend
 
-\<img src="[https://skillicons.dev/icons?i=python,opencv&theme=dark](https://skillicons.dev/icons?i=python,opencv\&theme=dark)" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,supabase,nodejs"/>
+</p>
 
-`NumPy` • `Pandas` • `Scikit-learn` • `Machine Learning`
+### Tools & Platforms
 
-### Database & Operating Systems
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,idea"/>
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=mysql,linux&theme=dark](https://skillicons.dev/icons?i=mysql,linux\&theme=dark)" />
+### Areas of Interest
 
-`DBMS` • `Database Fundamentals` • `Microsoft Office`
-
-### IoT & Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=arduino,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=arduino,git,github,vscode\&theme=dark)" />
-
-`ESP32` • `Arduino UNO` • `IoT` • `Automation`
-
-\</div>
+<p align="center">
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Internet%20of%20Things-008080?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Software%20Development-0078D4?style=for-the-badge"/>
+</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sbcoding271&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sbcoding271\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sbcoding271&show_icons=true&theme=radical&hide_border=true&include_all_commits=true"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sbcoding271&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sbcoding271\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbcoding271&layout=compact&theme=radical&hide_border=true"/>
 
-\<br/>
+<img src="https://streak-stats.demolab.com?user=sbcoding271&theme=radical&hide_border=true" width="75%"/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=sbcoding271&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=sbcoding271\&theme=tokyonight\&hide_border=true\&background=0D1117)"/>
-
-\</div>
+</div>
 
 ---
 
-## 📈 Contribution Graph
+## 🐍 Contribution Journey
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sbcoding271&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sbcoding271\&bg_color=0D1117\&color=38BDF8\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%"/>
-
-\</div>
+<div align="center">
+<img src="https://raw.githubusercontent.com/sbcoding271/sbcoding271/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+</div>
 
 ---
 
-## 🎯 Current Focus
+## 🌐 Connect With Me
 
-- Strengthening Data Structures and Algorithms.
-- Improving programming and problem-solving skills.
-- Exploring Artificial Intelligence and Machine Learning.
-- Learning modern software development technologies.
-- Building practical and innovative applications.
+<div align="center">
+
+📧 **Email:** sanskarboratesb@gmail.com
+
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sanskarboratesb)
+
+💻 **GitHub:** [sbcoding271](https://github.com/sbcoding271)
+
+</div>
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+<div align="center">
 
-\<div align="center">
+### ✨ Learn • Build • Innovate • Grow
 
-\<a href="[https://github.com/sbcoding271](https://github.com/sbcoding271)"> \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3c5f,50:243B55,100:141E30&height=100&section=footer"/>
 
-\<a href="[https://www.linkedin.com/in/sanskarboratesb](https://www.linkedin.com/in/sanskarboratesb)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="mailto\:sanskarboratesb\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Send%20Me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Send%20Me%20an%20Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-📧 [**sanskarboratesb@gmail.com**](mailto\:sanskarboratesb@gmail.com)
-
-💼 **LinkedIn:** [linkedin.com/in/sanskarboratesb](https://www.linkedin.com/in/sanskarboratesb)
-
-🐙 **GitHub:** [github.com/sbcoding271](https://github.com/sbcoding271)
-
-\<br/>
-
-**Thanks for visiting my profile! Let's build something amazing together.**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090D1F,30:253B80,65:6938C4,100:00B8D9&height=150&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090D1F,30:253B80,65:6938C4,100:00B8D9\&height=150\&section=footer\&animation=fadeIn)" width="100%"/>
-
-\</div>
-
+</div>
