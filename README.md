@@ -1,17 +1,26 @@
+
+<!-- ================================================= -->
+<!-- SANSKAR TANAJI BORATE | NEON DEVELOPER PROFILE    -->
+<!-- ================================================= -->
+
 <div align="center">
 
-<!-- ANIMATED HERO SECTION -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,30:172554,65:4F46E5,100:9333EA&text=SANSKAR%20TANAJI%20BORATE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descAlignY=58&descSize=15&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:182848,55:6A11CB,80:BE2EDD,100:00D4FF&height=250&section=header&text=SANSKAR%20TANAJI%20BORATE&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=COMPUTER%20ENGINEERING%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=58&animation=fadeIn"/>
 
-<!-- TYPING ANIMATION -->
 <a href="https://github.com/sbcoding271">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Sanskar+Borate+%F0%9F%91%8B;Computer+Engineering+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Exploring+IoT+%26+Emerging+Technologies+%F0%9F%8C%90;Building+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Sanskar+Borate+%F0%9F%91%8B;B.Tech+Computer+Engineering+Student+%F0%9F%8E%93;Software+Development+Enthusiast+%F0%9F%92%BB;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
 <br/>
 
+<img src="https://img.shields.io/badge/🎓-I²IT%20PUNE-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💻-COMPUTER%20ENGINEERING-00C6FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🚀-TECH%20ENTHUSIAST-FF4ECD?style=for-the-badge"/>
+
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/sanskarboratesb">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:sanskarboratesb@gmail.com">
 <img src="https://img.shields.io/badge/GMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -22,54 +31,40 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sbcoding271&label=PROFILE%20VIEWS&color=6366F1&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=sbcoding271&label=PROFILE%20VISITORS&color=9D4EDD&style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
-<h2 align="center">◈ ABOUT ME</h2>
+<h2 align="center">💫 ABOUT ME</h2>
 
-<img align="right" width="230" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif" alt="Developer animation"/>
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-Hello! I'm **Sanskar Tanaji Borate**, a Computer Engineering student at **International Institute of Information Technology (I²IT), Pune, Maharashtra, India.**
+### Hey! I'm Sanskar Tanaji Borate 👋
 
-I'm passionate about technology, programming, software development, Artificial Intelligence and building practical solutions to real-world problems.
+I'm a passionate **Computer Engineering student** at **International Institute of Information Technology (I²IT), Pune, Maharashtra, India.**
 
-- 🎓 Pursuing B.Tech in Computer Engineering at I²IT Pune.
+I enjoy programming, developing software solutions, exploring Artificial Intelligence and working with emerging technologies.
+
+- 🎓 Pursuing B.Tech in Computer Engineering.
 - 💻 Interested in Software Engineering and Application Development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌐 Interested in Web Development and Backend Technologies.
+- 🌐 Learning and developing Web Technologies.
 - 🔌 Exploring IoT and Embedded Systems.
-- 🚀 Focused on continuous learning and practical innovation.
-- 🌱 Always curious to learn, experiment and build.
-
-<br clear="right"/>
-
----
-
-<!-- EDUCATION -->
-<h2 align="center">🎓 EDUCATION</h2>
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center">
-
-### 🎓 Bachelor of Technology
-
-**Computer Engineering**
-
-International Institute of Information Technology (I²IT), Pune
+- 🐍 Working with Python and multiple programming languages.
+- 🚀 Passionate about learning and innovation.
 
 </td>
-<td width="50%" align="center">
+<td width="35%" align="center" valign="middle">
 
-### 📘 Diploma in Engineering
+<img src="https://github.com/sbcoding271.png" width="180" alt="Sanskar GitHub Profile Picture"/>
 
-**Information Technology**
+**SAN﻿SKAR BORATE**
 
-SVPM's Institute of Technology & Engineering, Malegaon (Bk)
+<sub>Learn • Build • Innovate</sub>
 
 </td>
 </tr>
@@ -77,150 +72,171 @@ SVPM's Institute of Technology & Engineering, Malegaon (Bk)
 
 ---
 
-<!-- EXPERIENCE -->
+<h2 align="center">🎓 EDUCATION</h2>
+
+<table width="100%">
+<tr>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/B.TECH-CURRENTLY%20PURSUING-8A2BE2?style=for-the-badge"/>
+
+### 🎓 Bachelor of Technology
+
+**Computer Engineering**
+
+International Institute of Information Technology (I²IT)
+
+📍 Pune, Maharashtra, India
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/DIPLOMA-COMPLETED-00A86B?style=for-the-badge"/>
+
+### 💻 Diploma in Engineering
+
+**Information Technology**
+
+SVPM's Institute of Technology & Engineering
+
+📍 Malegaon (Bk), Maharashtra, India
+
+**Completed | 2026**
+
+</td>
+</tr>
+</table>
+
+---
+
 <h2 align="center">💼 INTERNSHIP EXPERIENCE</h2>
 
 <div align="center">
 
-### 🏢 Air Guruji International
+<img src="https://img.shields.io/badge/AIR%20GURUJI%20INTERNATIONAL-AI%20%7C%20ML%20%7C%20IoT-7B2FF7?style=for-the-badge"/>
 
-**AI / ML / IoT / Python Intern**
+### 🏢 AI / ML / IoT / Python Intern
 
-📅 3-Month Internship | 2025
+**3-Month Internship | 2025**
 
 </div>
 
 - Gained practical exposure to Artificial Intelligence and Machine Learning.
 - Explored Python programming and automation.
 - Learned Internet of Things concepts and sensor-based systems.
-- Developed an understanding of real-world technology applications.
+- Understood real-world technology applications.
+- Explored AI-powered solutions and technical problem-solving.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-EC4899?style=flat-square"/>
-<img src="https://img.shields.io/badge/IoT-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-EC4899?style=flat-square"/>
+<img src="https://img.shields.io/badge/INTERNET%20OF%20THINGS-00BCD4?style=flat-square"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square"/>
+<img src="https://img.shields.io/badge/AUTOMATION-00A86B?style=flat-square"/>
 
 </div>
 
 ---
 
-<!-- TECH STACK -->
-<h2 align="center">⚡ TECH STACK & TECHNOLOGIES</h2>
+<h2 align="center">⚡ TECHNOLOGY STACK</h2>
 
 <h3 align="center">💻 Programming Languages</h3>
+
 <p align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark"/>
 </p>
 
 <h3 align="center">🌐 Web Development</h3>
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 </p>
 
 <h3 align="center">🗄️ Database & Backend</h3>
+
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark"/>
-<img src="https://img.shields.io/badge/Oracle%20Database-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 </p>
 
-<h3 align="center">🤖 AI / ML & Data Technologies</h3>
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ORACLE%20DATABASE-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/MYSQL%20WORKBENCH-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+<h3 align="center">🤖 Artificial Intelligence & Machine Learning</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/PYTHON%20FOR%20AI-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-8A2BE2?style=for-the-badge"/>
 </p>
 
 <h3 align="center">🔌 IoT & Embedded Systems</h3>
+
 <p align="center">
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wokwi-7B61FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Embedded%20Systems-2563EB?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark"/>
+<img src="https://img.shields.io/badge/ESP32-RED?style=for-the-badge&logo=espressif&logoColor=white"/>
+<img src="https://img.shields.io/badge/ARDUINO%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/WOKWI-IoT%20SIMULATOR-6A5ACD?style=for-the-badge"/>
 </p>
 
-<h3 align="center">🛠️ Development Tools & Platforms</h3>
+<h3 align="center">🛠️ Development Tools</h3>
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,arduino&theme=dark"/>
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark"/>
 </p>
 
 ---
 
-<!-- EXPERTISE -->
-<h2 align="center">🧠 AREAS OF INTEREST</h2>
+<h2 align="center">🚀 AREAS OF INTEREST</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-DB2777?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOFTWARE%20ENGINEERING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🧠%20ARTIFICIAL%20INTELLIGENCE-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🤖%20MACHINE%20LEARNING-EC4899?style=for-the-badge"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/INTERNET%20OF%20THINGS-059669?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/EMBEDDED%20SYSTEMS-D97706?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💻%20SOFTWARE%20ENGINEERING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🌐%20WEB%20DEVELOPMENT-00BCD4?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/🔌%20INTERNET%20OF%20THINGS-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/⚙️%20EMBEDDED%20SYSTEMS-F59E0B?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- GITHUB ANALYTICS -->
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sbcoding271&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbcoding271&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sbcoding271&show_icons=true&theme=radical&hide_border=true&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbcoding271&layout=compact&theme=radical&hide_border=true"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=sbcoding271&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=sbcoding271&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=sbcoding271&theme=radical&hide_border=true"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sbcoding271/sbcoding271/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-<!-- CONNECT -->
 <h2 align="center">🌐 LET'S CONNECT</h2>
 
 <div align="center">
 
-I'm always interested in connecting with developers, technology enthusiasts, innovators and like-minded people.
+### Let's connect, collaborate and create something amazing!
 
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/sanskarboratesb">
-<img src="https://img.shields.io/badge/LINKEDIN-SANSKAR%20BORATE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-SANSKAR%20BORATE-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<br/><br/>
 
 <a href="mailto:sanskarboratesb@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-SANSKARBORATESB%40GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-<br/><br/>
 
 <a href="https://github.com/sbcoding271">
 <img src="https://img.shields.io/badge/GITHUB-sbcoding271-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -228,12 +244,12 @@ I'm always interested in connecting with developers, technology enthusiasts, inn
 
 <br/><br/>
 
-### 💡 "Think. Build. Innovate. Repeat."
+### 💜 LEARN • BUILD • INNOVATE • GROW
 
-**Thanks for visiting my GitHub profile!** ⭐
+<sub>Engineering Ideas Into Reality 🚀</sub>
 
 </div>
 
-<!-- FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:4F46E5,100:050816&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,30:6A11CB,65:BE2EDD,100:050816&height=130&section=footer"/>
 
+<!-- END OF PROFILE -->
