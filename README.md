@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
 <!-- ANIMATED HERO SECTION -->
@@ -238,4 +237,3 @@ I'm always interested in connecting with developers, technology enthusiasts, inn
 <!-- FOOTER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:4F46E5,100:050816&height=120&section=footer"/>
 
-```
